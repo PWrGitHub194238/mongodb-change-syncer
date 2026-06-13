@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MongoDbChangeSyncer.Abstractions/MongoDbChangeSyncer.Abstractions.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Common/MongoDbChangeSyncer.Common.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Core/MongoDbChangeSyncer.Core.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Data.Abstractions/MongoDbChangeSyncer.Data.Abstractions.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Data.DI/MongoDbChangeSyncer.Data.DI.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Data.Models/MongoDbChangeSyncer.Data.Models.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Data/MongoDbChangeSyncer.Data.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.DI/MongoDbChangeSyncer.DI.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Messaging.Abstractions/MongoDbChangeSyncer.Messaging.Abstractions.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Messaging.DI/MongoDbChangeSyncer.Messaging.DI.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Messaging.MassTransit/MongoDbChangeSyncer.Messaging.MassTransit.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Playground/MongoDbChangeSyncer.Playground.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Worker.Consumers/MongoDbChangeSyncer.Worker.Consumers.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Worker.DI/MongoDbChangeSyncer.Worker.DI.csproj" />
+    <Project Path="src/MongoDbChangeSyncer.Worker/MongoDbChangeSyncer.Worker.csproj" />
+  </Folder>
+</Solution>
